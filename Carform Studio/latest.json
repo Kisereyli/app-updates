@@ -1,6 +1,6 @@
 {
-  "version": "0.2.3",
-  "sha256": "6810349dd72f4103f908e580a6975ccdb1f463de5997c0e3deab1b9f1822856a",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.2.3.exe",
-  "notes": "Fixes builds failing at the end, upside-down models, and cars coming out too wide."
+  "version": "0.2.4",
+  "sha256": "bacacbf32fca087f5d90f179c86f25e6d6d0ede6af24a0f7fbb26c7a76077792",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.2.4.exe",
+  "notes": "Your photos are now painted onto the model, and Carform works out which end is the front by itself."
 }
