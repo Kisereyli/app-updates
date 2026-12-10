@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
-  "sha256": "90e82273ab9c246490289a1b713387d3c9ec19c631814f9693f9204e91432298",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.5.0.exe",
-  "notes": "Tinted glass windows, and the wheels are now separate parts on their own axles so they can spin in a game."
+  "version": "0.6.1",
+  "sha256": "deb6145c662f354df2b234b7c45d07f97cdd1dc072b20429a9dca37fa83c4a84",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.6.1.exe",
+  "notes": "New: Clean game car builder (experimental) using Carform's own photo reader and fitted to your photos like blueprints; a blueprint check on the Review page; a Training page that shows what the AI sees; and a Settings page."
 }
