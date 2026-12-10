@@ -1,6 +1,6 @@
 {
-  "version": "0.3.0",
-  "sha256": "fa403e852ca932cb14763b0a99cb240b4a89de6584625f64436dc79c0a8832a8",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.3.0.exe",
-  "notes": "Clean round wheels, no more paint smears, and a new TRELLIS.2 test engine you can try on the Quality screen."
+  "version": "0.3.1",
+  "sha256": "29b6225327abd73af93a892b487234d34c6ed646d0819a4acfca5600e9c03383",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.3.1.exe",
+  "notes": "The Quality screen now says why Build is locked when TRELLIS.2 isn't downloaded yet."
 }
