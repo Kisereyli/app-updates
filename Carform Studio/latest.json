@@ -1,6 +1,6 @@
 {
-  "version": "0.3.1",
-  "sha256": "29b6225327abd73af93a892b487234d34c6ed646d0819a4acfca5600e9c03383",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.3.1.exe",
-  "notes": "The Quality screen now says why Build is locked when TRELLIS.2 isn't downloaded yet."
+  "version": "0.4.0",
+  "sha256": "fc0bd734a9508ab222b92486a9c15b975d5c9174a3c60750709612b73f5a64fa",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.4.0.exe",
+  "notes": "The AI now builds several tries and keeps the one that best matches your photos, and the car is mirrored from its cleaner side."
 }
