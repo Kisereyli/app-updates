@@ -1,6 +1,6 @@
 {
-  "version": "0.2.5",
-  "sha256": "f0c47c2cfd193dee46946a4e101fc1af702036f1d1e547400332622ff79d0bff",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.2.5.exe",
-  "notes": "More detailed shapes, smoother surfaces, and a sharp photo texture on the model."
+  "version": "0.3.0",
+  "sha256": "fa403e852ca932cb14763b0a99cb240b4a89de6584625f64436dc79c0a8832a8",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.3.0.exe",
+  "notes": "Clean round wheels, no more paint smears, and a new TRELLIS.2 test engine you can try on the Quality screen."
 }
