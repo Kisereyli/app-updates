@@ -1,6 +1,6 @@
 {
-  "version": "0.9.3",
-  "sha256": "d63db5cbb8e4515b79596611bc50abfcb70403e3aa681f6fe353cee9c8c0b91b",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Husk/Husk%200.9.3.exe",
-  "notes": "Added a 'Done before' marker on one-time actions (Remove all built-in apps, Remove Microsoft Store, Uninstall OneDrive, Deep clean Windows components) so you can see at a glance which ones you've already run, even though they can't be undone."
+  "version": "0.9.4",
+  "sha256": "929247c9197194702b6b661c0c3ac47a7917df172767bdcd29058bf50c4620a6",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Husk/Husk%200.9.4.exe",
+  "notes": "Auto-updates have moved to a new shared feed (app-updates). Everything else about Husk is unchanged."
 }

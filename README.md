@@ -7,4 +7,4 @@ open and install newer versions by themselves.
 | App | Folder |
 |---|---|
 | Carform Studio | `Carform Studio/` |
-| Husk | `Husk/` (copy; the installed Husk app still checks Kisereyli/husk until its code is updated) |
+| Husk | `Husk/` |
