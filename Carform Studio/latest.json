@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "sha256": "fc0bd734a9508ab222b92486a9c15b975d5c9174a3c60750709612b73f5a64fa",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.4.0.exe",
-  "notes": "The AI now builds several tries and keeps the one that best matches your photos, and the car is mirrored from its cleaner side."
+  "version": "0.4.1",
+  "sha256": "7b0ff0c2c3730d8a2daccf99fa0cbe653e599cb6a701a0b36c59eea8f265f77c",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.4.1.exe",
+  "notes": "TRELLIS.2 builds are rebuilt into one sealed body (no more holes or see-through patches), and cleaner detail levels for every engine."
 }
