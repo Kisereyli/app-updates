@@ -1,6 +1,6 @@
 {
-  "version": "0.4.1",
-  "sha256": "7b0ff0c2c3730d8a2daccf99fa0cbe653e599cb6a701a0b36c59eea8f265f77c",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.4.1.exe",
-  "notes": "TRELLIS.2 builds are rebuilt into one sealed body (no more holes or see-through patches), and cleaner detail levels for every engine."
+  "version": "0.5.0",
+  "sha256": "90e82273ab9c246490289a1b713387d3c9ec19c631814f9693f9204e91432298",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.5.0.exe",
+  "notes": "Tinted glass windows, and the wheels are now separate parts on their own axles so they can spin in a game."
 }
