@@ -1,6 +1,6 @@
 {
-  "version": "0.6.6",
-  "sha256": "fd78d488a38e34872cc1ad3c0f08a0be4bd387e30d7000451c7e52047bf11439",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.6.6.exe",
-  "notes": "Fixes Carform freezing when it opens (the borderless window's buttons)."
+  "version": "0.7.0",
+  "sha256": "1cb283c70cf61d84d199843b24ead5c35137cce42da65e1da786a66f301ae1b7",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.7.0.exe",
+  "notes": "Big safety update: builds, exports and restores can no longer lose your files if something crashes mid-way; uploads are checked; the app only accepts requests from itself. Game parts: rims, mirrors and grille come out as separate pieces, and FBX exports now carry their paint into Blender and Unreal. Hunyuan's code is now downloaded by the AI setup instead of shipping with the app, with an automatic region check for its licence. Triangle budgets are now hard limits."
 }
