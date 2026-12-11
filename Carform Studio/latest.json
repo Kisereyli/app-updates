@@ -1,6 +1,6 @@
 {
-  "version": "0.6.4",
-  "sha256": "e842072fa0dc572dc0900a7567d796ba1eb2a93a1183fb2780522a543189bf45",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.6.4.exe",
-  "notes": "New look: sidebar layout, car switcher, Ctrl+K search and an AI status badge. Photo gallery with folders, the last 3 builds kept with compare and switch back, review notes, and an in-depth Training page with a Start button."
+  "version": "0.6.5",
+  "sha256": "cafff2eba69d5bcdfa73ed4ab870328d580e78748cceddfa96b4b97d285295cb",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.6.5.exe",
+  "notes": "The full redesign: every page rebuilt to the new look. Opens in borderless full screen (F11 switches to a window). Custom quality now sets every detail level, texture size and AI setting."
 }
