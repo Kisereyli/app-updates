@@ -1,6 +1,6 @@
 {
-  "version": "0.9.6",
-  "sha256": "ab550bb0eea32db2a573be576de0a2a05c25b55e36e312d01ee4525e806fd280",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Husk/Husk%200.9.6.exe",
-  "notes": "Split 'Repair screenshots' into two separate buttons: 'Turn the clipboard service back on' (just the service, no app reinstall) and 'Reinstall Snipping Tool' (only for when it's actually missing \u2014 reinstalling always pulls the Store's current build, so use it only if you need the app back, not to fix pasting)."
+  "version": "0.9.7",
+  "sha256": "2edc4340f692ea1bd80de8562775accbc5a75d90359d3f039cd9ac2731245bd8",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Husk/Husk%200.9.7.exe",
+  "notes": "Fixed: 'Turn the clipboard service back on' was only flipping the registry template, which doesn't affect the copy already running this session (it only applies at next sign-in). It now also restarts the running clipboard service directly, so pasting a screenshot works immediately without signing out."
 }
