@@ -1,6 +1,6 @@
 {
-  "version": "0.6.1",
-  "sha256": "deb6145c662f354df2b234b7c45d07f97cdd1dc072b20429a9dca37fa83c4a84",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.6.1.exe",
-  "notes": "New: Clean game car builder (experimental) using Carform's own photo reader and fitted to your photos like blueprints; a blueprint check on the Review page; a Training page that shows what the AI sees; and a Settings page."
+  "version": "0.6.2",
+  "sha256": "5b6103c4dd1d5c9cf314d18b17c16275c9b0cf9be9f61af2fa5c4edbe9fabc88",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.6.2.exe",
+  "notes": "New panel reader and lights cutter AIs: headlights and taillights get their own materials a game can light up. AI sculpt is fitted to your side photos and the centre seam is fixed. Glass no longer shows up on the roof. The Training page lists Carform's own AIs."
 }
