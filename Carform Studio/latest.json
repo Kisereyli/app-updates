@@ -1,6 +1,6 @@
 {
-  "version": "0.6.5",
-  "sha256": "cafff2eba69d5bcdfa73ed4ab870328d580e78748cceddfa96b4b97d285295cb",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.6.5.exe",
-  "notes": "The full redesign: every page rebuilt to the new look. Opens in borderless full screen (F11 switches to a window). Custom quality now sets every detail level, texture size and AI setting."
+  "version": "0.6.6",
+  "sha256": "fd78d488a38e34872cc1ad3c0f08a0be4bd387e30d7000451c7e52047bf11439",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.6.6.exe",
+  "notes": "Fixes Carform freezing when it opens (the borderless window's buttons)."
 }
