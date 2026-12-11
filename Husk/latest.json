@@ -1,6 +1,6 @@
 {
-  "version": "0.9.4",
-  "sha256": "929247c9197194702b6b661c0c3ac47a7917df172767bdcd29058bf50c4620a6",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Husk/Husk%200.9.4.exe",
-  "notes": "Auto-updates have moved to a new shared feed (app-updates). Everything else about Husk is unchanged."
+  "version": "0.9.5",
+  "sha256": "7efadda5abd1409ba05b7451592ceee61b9944135ae3fd8b32de188647ee5691",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Husk/Husk%200.9.5.exe",
+  "notes": "Fixed: 'Turn off enhanced clipboard' now warns it can break pasting Win+Shift+S screenshots (it doesn't just affect Win+V). Snipping Tool is now hard-protected from every app-removal path, not just the bulk one. Added a 'Repair screenshots' button (Tweaks page) that re-enables the clipboard service and reinstalls Snipping Tool in one click. Undo buttons now explain why they're disabled when Husk never applied that change."
 }
