@@ -1,6 +1,6 @@
 {
-  "version": "0.6.2",
-  "sha256": "5b6103c4dd1d5c9cf314d18b17c16275c9b0cf9be9f61af2fa5c4edbe9fabc88",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.6.2.exe",
-  "notes": "New panel reader and lights cutter AIs: headlights and taillights get their own materials a game can light up. AI sculpt is fitted to your side photos and the centre seam is fixed. Glass no longer shows up on the roof. The Training page lists Carform's own AIs."
+  "version": "0.6.3",
+  "sha256": "6418b74c8bae8b4fa059b70bbad6d14c0cfb820c953ca4d5e2257781544074b6",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Carform%20Studio/Carform%20Studio%20Setup%200.6.3.exe",
+  "notes": "Fixes: side photos of different colour cars no longer paint the car two colours (the matching side is mirrored); the Clean game car always gets wheels; the 3D shape is only reused when the photos, sizes and AI versions are truly the same."
 }
