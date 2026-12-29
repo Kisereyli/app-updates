@@ -1,6 +1,6 @@
 {
-  "version": "0.9.7",
-  "sha256": "2edc4340f692ea1bd80de8562775accbc5a75d90359d3f039cd9ac2731245bd8",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Husk/Husk%200.9.7.exe",
-  "notes": "Fixed: 'Turn the clipboard service back on' was only flipping the registry template, which doesn't affect the copy already running this session (it only applies at next sign-in). It now also restarts the running clipboard service directly, so pasting a screenshot works immediately without signing out."
+  "version": "0.9.8",
+  "sha256": "5029d552da31ad5cbd11d671ed2db67b125a27e517a18df14f6d900c0dc25d3a",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Husk/Husk%200.9.8.exe",
+  "notes": "Added a 'Boost the game's process priority' tweak: one click raises the active game window's process to High priority through Windows' scheduler, on top of the existing Game Mode / multimedia-scheduler tweaks. Run it each session (it doesn't persist across game restarts)."
 }
