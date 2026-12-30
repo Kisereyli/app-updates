@@ -1,6 +1,6 @@
 {
-  "version": "0.9.8",
-  "sha256": "5029d552da31ad5cbd11d671ed2db67b125a27e517a18df14f6d900c0dc25d3a",
-  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Husk/Husk%200.9.8.exe",
-  "notes": "Added a 'Boost the game's process priority' tweak: one click raises the active game window's process to High priority through Windows' scheduler, on top of the existing Game Mode / multimedia-scheduler tweaks. Run it each session (it doesn't persist across game restarts)."
+  "version": "0.9.9",
+  "sha256": "43a52baa5b63a3488e0f3e4262097fa0175777f9e9412bd55b562a2806e406e1",
+  "url": "https://raw.githubusercontent.com/Kisereyli/app-updates/main/Husk/Husk%200.9.9.exe",
+  "notes": "Fixed the exe's internal product name (was still the old codename \"Stripped\", which is why Start Menu grouped it under that instead of \"Husk\") and gave the exe a real icon for the first time, using the exact hexagon mark from the app header instead of the generic blank-page icon."
 }
